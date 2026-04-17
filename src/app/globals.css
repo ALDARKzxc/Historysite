@@ -4,6 +4,8 @@
 
 :root {
   color-scheme: light;
+  --font-sans: "Segoe UI", "Trebuchet MS", sans-serif;
+  --font-serif: "Georgia", "Times New Roman", serif;
 }
 
 html {
